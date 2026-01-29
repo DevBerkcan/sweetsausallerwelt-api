@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "NvrrmGfIMCdkPdcGOJVL+JFPkAUrdX0tJcN3kdMWDqc=",
+  "Source": "SweetShop.API",
+  "BasePath": "_content/SweetShop.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

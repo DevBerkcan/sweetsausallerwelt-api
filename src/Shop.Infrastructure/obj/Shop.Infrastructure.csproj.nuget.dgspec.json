@@ -1,0 +1,209 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Infrastructure/Shop.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/Shop.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/Shop.Application.csproj",
+        "projectName": "Shop.Application",
+        "projectPath": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/Shop.Application.csproj",
+        "packagesPath": "/Users/berkcan/.nuget/packages/",
+        "outputPath": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/berkcan/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/Shop.Domain.csproj": {
+                "projectPath": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/Shop.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/Shop.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/Shop.Domain.csproj",
+        "projectName": "Shop.Domain",
+        "projectPath": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/Shop.Domain.csproj",
+        "packagesPath": "/Users/berkcan/.nuget/packages/",
+        "outputPath": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/berkcan/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Infrastructure/Shop.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Infrastructure/Shop.Infrastructure.csproj",
+        "projectName": "Shop.Infrastructure",
+        "projectPath": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Infrastructure/Shop.Infrastructure.csproj",
+        "packagesPath": "/Users/berkcan/.nuget/packages/",
+        "outputPath": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/berkcan/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/Shop.Application.csproj": {
+                "projectPath": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/Shop.Application.csproj"
+              },
+              "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/Shop.Domain.csproj": {
+                "projectPath": "/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/Shop.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

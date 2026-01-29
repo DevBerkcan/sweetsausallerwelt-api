@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/SweetShop.API.props" />
+</Project>

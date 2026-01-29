@@ -1,0 +1,15 @@
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/bin/Debug/net8.0/Shop.Application.deps.json
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/bin/Debug/net8.0/Shop.Application.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/bin/Debug/net8.0/Shop.Application.pdb
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/bin/Debug/net8.0/Shop.Domain.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/bin/Debug/net8.0/Shop.Domain.pdb
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/obj/Debug/net8.0/Shop.Application.csproj.AssemblyReference.cache
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/obj/Debug/net8.0/Shop.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/obj/Debug/net8.0/Shop.Application.AssemblyInfoInputs.cache
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/obj/Debug/net8.0/Shop.Application.AssemblyInfo.cs
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/obj/Debug/net8.0/Shop.Application.csproj.CoreCompileInputs.cache
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/obj/Debug/net8.0/Shop.App.3200E812.Up2Date
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/obj/Debug/net8.0/Shop.Application.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/obj/Debug/net8.0/refint/Shop.Application.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/obj/Debug/net8.0/Shop.Application.pdb
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Application/obj/Debug/net8.0/ref/Shop.Application.dll

@@ -1,0 +1,11 @@
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/bin/Debug/net8.0/Shop.Domain.deps.json
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/bin/Debug/net8.0/Shop.Domain.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/bin/Debug/net8.0/Shop.Domain.pdb
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/obj/Debug/net8.0/Shop.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/obj/Debug/net8.0/Shop.Domain.AssemblyInfoInputs.cache
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/obj/Debug/net8.0/Shop.Domain.AssemblyInfo.cs
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/obj/Debug/net8.0/Shop.Domain.csproj.CoreCompileInputs.cache
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/obj/Debug/net8.0/Shop.Domain.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/obj/Debug/net8.0/refint/Shop.Domain.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/obj/Debug/net8.0/Shop.Domain.pdb
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/src/Shop.Domain/obj/Debug/net8.0/ref/Shop.Domain.dll

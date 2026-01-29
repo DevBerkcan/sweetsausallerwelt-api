@@ -1,0 +1,66 @@
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/appsettings.Development.json
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/appsettings.json
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/SweetShop.API
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/SweetShop.API.deps.json
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/SweetShop.API.runtimeconfig.json
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/SweetShop.API.dll
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/SweetShop.API.pdb
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/SweetShop.API.csproj.AssemblyReference.cache
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/SweetShop.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/SweetShop.API.AssemblyInfoInputs.cache
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/SweetShop.API.AssemblyInfo.cs
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/SweetShop.API.csproj.CoreCompileInputs.cache
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/SweetShop.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/SweetShop.API.MvcApplicationPartsAssemblyInfo.cache
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/staticwebassets.build.json
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/staticwebassets.development.json
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/staticwebassets/msbuild.SweetShop.API.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/staticwebassets/msbuild.build.SweetShop.API.props
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.SweetShop.API.props
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.SweetShop.API.props
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/scopedcss/bundle/SweetShop.API.styles.css
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/SweetSho.AD640DC8.Up2Date
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/SweetShop.API.dll
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/refint/SweetShop.API.dll
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/SweetShop.API.pdb
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/SweetShop.API.genruntimeconfig.cache
+/Users/berkcan/.gemini/antigravity/scratch/sweet-shop-app/backend/obj/Debug/net8.0/ref/SweetShop.API.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/appsettings.Development.json
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/appsettings.json
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/SweetShop.API
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/SweetShop.API.deps.json
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/SweetShop.API.runtimeconfig.json
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/SweetShop.API.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/SweetShop.API.pdb
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/Microsoft.AspNetCore.OpenApi.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/SweetShop.API.csproj.AssemblyReference.cache
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/SweetShop.API.GeneratedMSBuildEditorConfig.editorconfig
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/SweetShop.API.AssemblyInfoInputs.cache
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/SweetShop.API.AssemblyInfo.cs
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/SweetShop.API.csproj.CoreCompileInputs.cache
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/SweetShop.API.MvcApplicationPartsAssemblyInfo.cs
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/SweetShop.API.MvcApplicationPartsAssemblyInfo.cache
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/staticwebassets.build.json
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/staticwebassets.development.json
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/staticwebassets/msbuild.SweetShop.API.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/staticwebassets/msbuild.build.SweetShop.API.props
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.SweetShop.API.props
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.SweetShop.API.props
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/scopedcss/bundle/SweetShop.API.styles.css
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/SweetSho.AD640DC8.Up2Date
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/SweetShop.API.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/refint/SweetShop.API.dll
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/SweetShop.API.pdb
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/SweetShop.API.genruntimeconfig.cache
+/Users/berkcan/Dropbox/Mac (2)/Documents/Sweets Homepage 2026 Shop/backend/obj/Debug/net8.0/ref/SweetShop.API.dll

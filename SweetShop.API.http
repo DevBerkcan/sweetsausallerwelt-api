@@ -1,0 +1,6 @@
+@SweetShop.API_HostAddress = http://localhost:5044
+
+GET {{SweetShop.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
